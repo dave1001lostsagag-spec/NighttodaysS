@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+<head>
+	<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        document.getElementById("welcome-message").innerText = 
+            "Welcome to my website!";
+    });
+</script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mustache Enthusiast</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width : 568px)">
+	<script type="text/javascript" src="js/mobile.js"></script>
+</head>
+<body>
+	<div id="welcome-message"></div>
+	<div id="header">
+		<a href="index.html" class="logo">
+			<img src="images/Nighttodays.png" alt="">
+		</a>
+		<ul id="navigation">
+			<li class="selected">
+				<a href="index.html">home</a>
+			</li>
+			<li>
+				<a href="about.html">about me</a>
+			</li>
+			<li>
+				<a href="gallery.html">gallery</a>
+			</li>
+			<li>
+				<a href="contact.html">My camera</a>
+			</li>
+		</ul>
+	</div>
+	<div id="body">
+		<div id="featured">
+			<img src="images/inm.jpg" alt="">
+			<div>
+				<h2>My Journey</h2>
+				<a onclick="toggleTheme()">Dark/Light</a>
+				<script>
+  					function toggleTheme() {
+    				document.body.classList.toggle("dark-mode");
+  }
+				</script>
+				<h3 class="hover-line-text" style="cursor:pointer;"
+    onclick="window.open('https://freewebsitetemplates.com/preview/mustacheenthusiast/index.html', '_blank')">
+    <b>Original Website</b>
+</h3>
+			</div>
+		</div>
+		<ul>
+			<li>
+				<a href="gallery.html">
+					<img src="images/in1.jpg" alt="">
+					<span>Kobe</span>
+				</a>
+			</li>
+			<li>
+				<a href="gallery.html">
+					<img src="images/in2.jpg" alt="">
+					<span>Kyoto</span>
+				</a>
+			</li>
+			<li>
+				<a href="gallery.html">
+					<img src="images/in3.jpg" alt="">
+					<span>Kamikochi</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+	<div id="footer">
+		<div id="footer">
+		<div>
+			<p>&copy; SATITSATHIAN CHONRABUT 25224562</p>
+			<ul>
+				<li>
+					<a href="https://x.com/nighttodays1001?s=21&t=gKc2Wu_s2bZ4oY21Wq8BoQ" id="twitter">twitter</a>
+				</li>
+				<li>
+					<a href="https://www.instagram.com/_dav_ez/" id="instagram">instagram</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</body>
+</html>
